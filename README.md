@@ -71,4 +71,4 @@ The integration of clustering features yielded a dramatic improvement in the per
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/FARTASH-421/FInal-Project-Machine-Learning.git
+   git clone https://github.com/FARTASH-421/Data-Mining-Hybrid-Heart-Disease-Classifier.git
